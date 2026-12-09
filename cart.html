@@ -1,5 +1,87 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
-<head><title>Shopping Cart | HOME BUDDY STORE</title><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#1A0800"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="css/style.css"><meta name="description" content="HomeBuddy Store — fitness equipment and home workout gear."></head>
-<body><div id="site-header"></div><main><section class="page-hero"><div class="container"><p class="eyebrow">YOUR PICKS</p><h1>SHOPPING CART.</h1><p>Review your gear, adjust quantities, and get ready for your next home workout.</p></div></section><section class="cart-section"><div class="container cart-layout"><div><div class="cart-heading"><h2>Your Items</h2><button class="text-button" id="clear-cart">Clear all</button></div><div class="cart-items" id="cart-items"></div><p id="cart-empty-note" class="muted" hidden>Belum ada produk di keranjang.</p><a href="produk.html" class="text-link">← Continue Shopping</a></div><aside class="summary-card"><h3>Order Summary</h3><div class="summary-line"><span>Subtotal</span><strong id="summary-subtotal">Rp0</strong></div><div class="summary-line"><span>Discount</span><strong id="summary-discount">− Rp0</strong></div><div class="summary-line"><span>Shipping estimate</span><strong id="summary-shipping">Rp0</strong></div><div class="summary-line summary-total"><span>Total</span><strong id="summary-total">Rp0</strong></div><div class="voucher-box"><label for="voucher-code">Have a voucher?</label><div class="voucher-controls"><input id="voucher-code" type="text" placeholder="Enter code"><button class="btn btn-outline btn-small" id="apply-voucher">Apply</button></div><p id="voucher-message" class="form-message"></p><p id="cart-voucher-applied" class="form-message success"></p><small class="muted">Demo codes: HOMBUDDY10 · START25</small></div><a class="btn btn-primary" id="checkout-link" href="checkout.html">Proceed to Checkout ↗</a><p class="summary-footnote">Shipping and payment are simulated for this demo.</p></aside></div></section></main><div id="site-footer"></div><script src="js/data.js" defer></script><script src="js/script.js" defer></script><script src="js/cart.js" defer></script></body>
+  <head>
+    <title>Shopping Cart | HOME BUDDY STORE</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1A0800" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="css/style.css" />
+    <meta
+      name="description"
+      content="HomeBuddy Store — fitness equipment and home workout gear."
+    />
+  </head>
+  <body>
+    <div id="site-header"></div>
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow">YOUR PICKS</p>
+          <h1>SHOPPING CART.</h1>
+          <p>
+            Review your gear, adjust quantities, and get ready for your next
+            home workout.
+          </p>
+        </div>
+      </section>
+      <section class="cart-section">
+        <div class="container cart-layout">
+          <div>
+            <div class="cart-heading">
+              <h2>Your Items</h2>
+              <button class="text-button" id="clear-cart">Clear all</button>
+            </div>
+            <div class="cart-items" id="cart-items"></div>
+            <p id="cart-empty-note" class="muted" hidden>
+              Belum ada produk di keranjang.
+            </p>
+            <a href="produk.html" class="text-link">← Continue Shopping</a>
+          </div>
+          <aside class="summary-card">
+            <h3>Order Summary</h3>
+            <div class="summary-line">
+              <span>Subtotal</span><strong id="summary-subtotal">Rp0</strong>
+            </div>
+            <div class="summary-line">
+              <span>Discount</span><strong id="summary-discount">− Rp0</strong>
+            </div>
+            <div class="summary-line">
+              <span>Shipping estimate</span
+              ><strong id="summary-shipping">Rp0</strong>
+            </div>
+            <div class="summary-line summary-total">
+              <span>Total</span><strong id="summary-total">Rp0</strong>
+            </div>
+            <div class="voucher-box">
+              <label for="voucher-code">Have a voucher?</label>
+              <div class="voucher-controls">
+                <input
+                  id="voucher-code"
+                  type="text"
+                  placeholder="Enter code"
+                /><button class="btn btn-outline btn-small" id="apply-voucher">
+                  Apply
+                </button>
+              </div>
+              <p id="voucher-message" class="form-message"></p>
+              <p id="cart-voucher-applied" class="form-message success"></p>
+              <small class="muted">Demo codes: HOMBUDDY10 · START25</small>
+            </div>
+            <a class="btn btn-primary" id="checkout-link" href="checkout.html"
+              >Proceed to Checkout ↗</a
+            >
+            <p class="summary-footnote">
+              Shipping and payment are simulated for this demo.
+            </p>
+          </aside>
+        </div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+    <script src="js/data.js" defer></script>
+    <script src="js/script.js" defer></script>
+    <script src="js/cart.js" defer></script>
+  </body>
 </html>
